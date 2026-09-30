@@ -1,0 +1,14 @@
+# Temporary and cache files
+~$*.xlsx
+~$*.xls
+*.tmp
+*.log
+
+# OS metadata files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment and sensitive keys
+.env
+*.local
